@@ -1,0 +1,6 @@
+{
+  // PREVIEW only: static files, no server code, no custom domain. noindex is set in index.html and public/_headers.
+  "name": "aims-chess-preview",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}

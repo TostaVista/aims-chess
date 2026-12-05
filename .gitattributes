@@ -1,0 +1,4 @@
+* text=auto eol=lf
+public/engine/* -text
+*.png binary
+*.wasm binary
